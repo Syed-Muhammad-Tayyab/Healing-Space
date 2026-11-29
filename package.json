@@ -1,0 +1,16 @@
+{
+  "name": "healing-space",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Healing Space — digital mental health & psychological support platform for students. Developed by Syed Muhammad Tayyab.",
+  "author": "Syed Muhammad Tayyab (https://github.com/Syed-Muhammad-Tayyab)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Syed-Muhammad-Tayyab/Healing-Space.git" },
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  }
+}

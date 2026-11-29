@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F8FD8"><animate attributeName="stop-color" values="#4F8FD8;#8E97E6;#71B2F4;#4F8FD8" dur="14s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#A9B4EE"><animate attributeName="stop-color" values="#A9B4EE;#71B2F4;#C7B8F2;#A9B4EE" dur="14s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+  <ellipse cx="600" cy="190" rx="430" ry="160" fill="url(#glow)"><animate attributeName="rx" values="400;460;400" dur="8s" repeatCount="indefinite"/></ellipse>
+  <g fill="#fff" opacity=".16">
+    <ellipse cx="150" cy="95" rx="90" ry="26"><animate attributeName="cx" values="150;190;150" dur="18s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="1040" cy="270" rx="110" ry="30"><animate attributeName="cx" values="1040;990;1040" dur="20s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="980" cy="90" rx="60" ry="18"/>
+  </g>
+  <circle cx="600" cy="190" r="6" fill="#fff" opacity=".0"/>
+  <rect x="0" y="0" width="1200" height="44" rx="22" fill="#0E121B" opacity=".18"/>
+  <text x="600" y="29" text-anchor="middle" font-family="Segoe UI,Verdana,sans-serif" font-size="16" font-weight="700" fill="#fff" letter-spacing="2">🌿 DEVELOPED BY SYED MUHAMMAD TAYYAB 🌿</text>
+  <g font-size="58" filter="url(#sh)">
+    <text x="115" y="215">🧠<animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="4s" repeatCount="indefinite"/></text>
+    <text x="1020" y="215">🌱<animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="4.6s" repeatCount="indefinite"/></text>
+  </g>
+  <text x="600" y="158" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="64" fill="#fff" filter="url(#sh)">Healing Space</text>
+  <text x="600" y="206" text-anchor="middle" font-family="Segoe UI,Verdana,sans-serif" font-size="24" font-weight="600" fill="#fff" opacity=".96">Digital Mental Health &amp; Psychological Support for Students</text>
+  <g font-family="Segoe UI,Verdana,sans-serif" font-size="15" font-weight="700" fill="#fff">
+    <rect x="285" y="240" width="140" height="34" rx="17" fill="#fff" opacity=".22"/><text x="355" y="262" text-anchor="middle">React 19</text>
+    <rect x="440" y="240" width="140" height="34" rx="17" fill="#fff" opacity=".22"/><text x="510" y="262" text-anchor="middle">Express</text>
+    <rect x="595" y="240" width="140" height="34" rx="17" fill="#fff" opacity=".22"/><text x="665" y="262" text-anchor="middle">MongoDB</text>
+    <rect x="750" y="240" width="165" height="34" rx="17" fill="#fff" opacity=".22"/><text x="832" y="262" text-anchor="middle">Groq · Llama 3.3</text>
+  </g>
+  <text x="600" y="316" text-anchor="middle" font-family="Segoe UI,Verdana,sans-serif" font-size="14" fill="#fff" opacity=".88">Breathe · Reflect · Connect · Heal  —  github.com/Syed-Muhammad-Tayyab</text>
+</svg>
